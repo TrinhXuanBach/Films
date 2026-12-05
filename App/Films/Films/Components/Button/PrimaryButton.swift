@@ -26,5 +26,6 @@ struct PrimaryButton<Content: View>: View {
         .frame(maxWidth: .infinity)
         .background(Color.palleteAccent)
         .clipShape(RoundedRectangle(cornerSize: .init(width: 16, height: 16)))
+        .contentShape(Rectangle())
     }
 }

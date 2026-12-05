@@ -10,9 +10,9 @@ import Combine
 
 struct IndicatorView: View {
     @State var animatable: [AnimatableModel] = [
-        AnimatableModel(isAnimating: false, delay: .zero),
-        AnimatableModel(isAnimating: false, delay: .zero),
-        AnimatableModel(isAnimating: false, delay: .zero)
+        AnimatableModel(isAnimating: false, delay: .zero, duration: 0.75),
+        AnimatableModel(isAnimating: false, delay: .zero, duration: 0.75),
+        AnimatableModel(isAnimating: false, delay: .zero, duration: 0.75)
     ]
     
     var body: some View {
@@ -24,9 +24,9 @@ struct IndicatorView: View {
         }
         .onAppear {
             animatable = [
-                AnimatableModel(isAnimating: true, delay: .zero),
-                AnimatableModel(isAnimating: true, delay: 0.75),
-                AnimatableModel(isAnimating: true, delay: 1.5)
+                AnimatableModel(isAnimating: true, delay: .zero, duration: 0.75),
+                AnimatableModel(isAnimating: true, delay: 0.75, duration: 0.75),
+                AnimatableModel(isAnimating: true, delay: 1.5, duration: 0.75)
             ]
         }
     }

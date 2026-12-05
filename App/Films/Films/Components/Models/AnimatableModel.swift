@@ -7,12 +7,18 @@
 
 import SwiftUI
 
-struct AnimatableModel {
-    let isAnimating: Bool
+struct AnimatableModel: Equatable {
+    var isAnimating: Bool
     let delay: TimeInterval
+    let duration: TimeInterval
     
-    init(isAnimating: Bool, delay: TimeInterval) {
+    init(isAnimating: Bool, delay: TimeInterval, duration: TimeInterval) {
         self.isAnimating = isAnimating
         self.delay = delay
+        self.duration = duration
+    }
+    
+    mutating func updateIsAnimating(_ isAnimating: Bool) {
+        self.isAnimating = isAnimating
     }
 }

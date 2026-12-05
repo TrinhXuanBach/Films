@@ -87,6 +87,10 @@ struct SplashView: View {
         var indexStatusContent = Int.zero
         
         while true {
+            guard !Task.isCancelled else {
+                return
+            }
+            
             indexStatusContent = (indexStatusContent + 1) % statusContents.count
             try? await Task.sleep(nanoseconds: 750_000_000)
             
